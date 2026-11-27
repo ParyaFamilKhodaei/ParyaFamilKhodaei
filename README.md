@@ -149,7 +149,7 @@ Here are a few projects from my GitHub that reflect my journey into machine lear
 ## 📊 My GitHub at a Glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnoshaSameti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ParyaFamilKhodaei&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParyaFamilKhodaei&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most-used programming languages"/>
 </div>
 
